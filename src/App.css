@@ -1,0 +1,178 @@
+/* Very basic theme toggle styles */
+.basic-theme-light {
+  background: #fff !important;
+  color: #000 !important;
+}
+.basic-theme-dark {
+  background: #000 !important;
+  color: #fff !important;
+}
+.basic-theme-dark .news-header,
+.basic-theme-dark .category-nav,
+.basic-theme-dark .news-main,
+.basic-theme-dark .news-card {
+  background: #000 !important;
+  color: #fff !important;
+  border-color: #000 !important;
+}
+.basic-theme-light .news-header,
+.basic-theme-light .category-nav,
+.basic-theme-light .news-main,
+.basic-theme-light .news-card {
+  background: #fff !important;
+  color: #000 !important;
+  border-color: #fff !important;
+}
+/* App-wide professional UI styles */
+.news-header {
+  background: #fff;
+  border-bottom: 1px solid #e5e7eb;
+  padding: 24px 0 12px 0;
+  margin-bottom: 0;
+}
+
+.news-app-title {
+  font-size: 2.2rem;
+  font-weight: 700;
+  color: #1a202c;
+  margin: 0;
+  letter-spacing: 1px;
+  text-align: center;
+}
+
+.category-nav {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  padding: 18px 0 18px 0;
+  background: #f8f9fa;
+  border-bottom: 1px solid #e5e7eb;
+  margin-bottom: 24px;
+}
+
+.category-btn {
+  background: #fff;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  padding: 8px 18px;
+  font-size: 1rem;
+  color: #222;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.13s, border 0.13s, color 0.13s;
+  outline: none;
+}
+.category-btn:hover {
+  background: #f1f5f9;
+  border-color: #a1a1aa;
+}
+.category-btn.active {
+  background: #2563eb;
+  color: #fff;
+  border-color: #2563eb;
+}
+
+.news-main {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 0 32px 0;
+}
+/* News UI Enhancements */
+/* Basic & Professional News UI */
+.news-category-title {
+  text-align: left;
+  margin: 32px 0 16px 0;
+  font-size: 1.7rem;
+  color: #222;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+.news-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 20px;
+  padding: 0 8px 32px 8px;
+}
+
+.news-card {
+  background: #fafbfc;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+  transition: box-shadow 0.15s;
+  cursor: pointer;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  border: 1px solid #e5e7eb;
+}
+.news-card:hover {
+  box-shadow: 0 4px 16px rgba(0,0,0,0.10);
+}
+
+.news-image {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  background: #f3f4f6;
+}
+
+.news-content {
+  padding: 14px 14px 12px 14px;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.news-title {
+  font-size: 1.05rem;
+  font-weight: 500;
+  margin: 0 0 8px 0;
+  color: #222;
+  line-height: 1.3;
+}
+
+.news-description {
+  font-size: 0.97rem;
+  color: #444;
+  margin: 0;
+  flex: 1;
+}
+.App {
+  text-align: center;
+}
+
+.App-logo {
+  height: 40vmin;
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .App-logo {
+    animation: App-logo-spin infinite 20s linear;
+  }
+}
+
+.App-header {
+  background-color: #282c34;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: calc(10px + 2vmin);
+  color: white;
+}
+
+.App-link {
+  color: #61dafb;
+}
+
+@keyframes App-logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
